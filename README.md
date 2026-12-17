@@ -1,6 +1,6 @@
-# Anonymous ACL Submission
+# Anonymous 
 
-This repository contains code for an anonymous ACL submission.
+This repository contains code for an anonymous 
 
 All analyzed datasets required to reproduce the experiments are available.
 
